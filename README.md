@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Samriddha 👋
 
-<!--
-**samriddharay2007/samriddharay2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B-Tech student at IIT Delhi, learning Python and data science one project at a time.
 
-Here are some ideas to get you started:
+## 🔭 What I'm doing
+- Building small projects to practise what I learn
+- Currently learning: NumPy, Git and GitHub
+- Next up: Pandas and Matplotlib
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- **Image Filter Toolkit**: photo filters built from scratch using only NumPy (blur, sepia, threshold and more)
+
+## 🛠 Tools
+Python · NumPy · Pillow · VS Code · Git
+
+## 📫 Connect
+https://www.linkedin.com/in/samriddha-ray-508329420/
